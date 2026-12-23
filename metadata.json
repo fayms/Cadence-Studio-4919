@@ -1,0 +1,6 @@
+{
+  "name": "Cadence Studio",
+  "description": "Multimodal text-to-speech studio with man and woman voiceovers for plain text, Markdown, PDFs, images, and presentation slides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
